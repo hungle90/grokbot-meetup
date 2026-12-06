@@ -10,168 +10,135 @@
   <header>
     <div class="container header-inner">
       <div class="logo">Grok Bot Meetup</div>
-      <nav>
-        <button class="lang-btn active" data-lang="en">EN</button>
-        <button class="lang-btn" data-lang="vi">VI</button>
-      </nav>
+      <div class="header-right">
+        <nav class="lang">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="vi">VI</button>
+        </nav>
+        <div class="slide-nav">
+          <button id="prev">←</button>
+          <span id="counter">1 / 1</span>
+          <button id="next">→</button>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="container">
+  <main id="slides">
+    <section class="slide active hero">
+      <div class="slide-inner">
         <p class="eyebrow" data-en="BUILD YOUR OWN" data-vi="XÂY DỰNG">BUILD YOUR OWN</p>
-        <h1 data-en="GROK BOT" data-vi="GROK BOT">GROK BOT</h1>
+        <h1>GROK BOT</h1>
         <p class="subtitle" data-en="Introduction & hands-on demo" data-vi="Giới thiệu & demo thực hành">Introduction & hands-on demo</p>
-        <p class="meta" data-en="Hung Le · Grok Bot Hanoi Meetup" data-vi="Hung Le · Grok Bot Hanoi Meetup">Hung Le · Grok Bot Hanoi Meetup</p>
+        <p class="meta">Hung Le · Grok Bot Hanoi Meetup</p>
       </div>
     </section>
 
-    <section>
-      <div class="container">
+    <section class="slide">
+      <div class="slide-inner">
         <h2 data-en="Agenda" data-vi="Nội dung">Agenda</h2>
         <div class="agenda-list">
-          <div class="agenda-item">
-            <span class="num">1</span>
-            <div>
-              <strong data-en="What is Grok Bot?" data-vi="Grok Bot là gì?">What is Grok Bot?</strong>
-              <p data-en="Agent + its own cloud computer" data-vi="Agent + máy tính đám mây riêng">Agent + its own cloud computer</p>
-            </div>
-          </div>
-          <div class="agenda-item">
-            <span class="num">2</span>
-            <div>
-              <strong data-en="Create your first Bot" data-vi="Tạo Bot đầu tiên">Create your first Bot</strong>
-              <p data-en="Name, Title, Description" data-vi="Name, Title, Description">Name, Title, Description</p>
-            </div>
-          </div>
-          <div class="agenda-item">
-            <span class="num">3</span>
-            <div>
-              <strong data-en="Live demo & next steps" data-vi="Demo trực tiếp & bước tiếp theo">Live demo & next steps</strong>
-              <p data-en="Write a description, run a task, set a routine" data-vi="Viết description, chạy task, thiết lập routine">Write a description, run a task, set a routine</p>
-            </div>
-          </div>
+          <div class="agenda-item"><span class="num">1</span><div><strong data-en="What is Grok Bot?" data-vi="Grok Bot là gì?">What is Grok Bot?</strong><p data-en="Agent + its own cloud computer" data-vi="Agent + máy tính đám mây riêng">Agent + its own cloud computer</p></div></div>
+          <div class="agenda-item"><span class="num">2</span><div><strong data-en="Create your first Bot" data-vi="Tạo Bot đầu tiên">Create your first Bot</strong><p data-en="Name, Title, Description" data-vi="Name, Title, Description">Name, Title, Description</p></div></div>
+          <div class="agenda-item"><span class="num">3</span><div><strong data-en="Live demo & next steps" data-vi="Demo trực tiếp & bước tiếp theo">Live demo & next steps</strong><p data-en="Write a description, run a task, set a routine" data-vi="Viết description, chạy task, thiết lập routine">Write a description, run a task, set a routine</p></div></div>
         </div>
       </div>
     </section>
 
-    <section class="alt">
-      <div class="container">
+    <section class="slide">
+      <div class="slide-inner">
         <h2 data-en="What is Grok Bot?" data-vi="Grok Bot là gì?">What is Grok Bot?</h2>
         <div class="cards-grid">
-          <div class="card">
-            <h3 data-en="Agent with its own computer" data-vi="Agent có máy tính riêng">Agent with its own computer</h3>
-            <p data-en="Desktop, browser, files, and terminal in the cloud. Keeps working after you close your laptop." data-vi="Desktop, browser, file và terminal trên cloud. Tiếp tục làm việc sau khi bạn tắt laptop.">Desktop, browser, files, and terminal in the cloud. Keeps working after you close your laptop.</p>
-          </div>
-          <div class="card">
-            <h3 data-en="Named role with a clear job" data-vi="Vai trò rõ ràng">Named role with a clear job</h3>
-            <p data-en="Each Bot keeps its own memory and routines. Not a one-off chat that forgets everything." data-vi="Mỗi Bot có memory và routine riêng. Không phải chat một lần rồi quên hết.">Each Bot keeps its own memory and routines. Not a one-off chat that forgets everything.</p>
-          </div>
-          <div class="card">
-            <h3 data-en="Does real work" data-vi="Làm việc thật">Does real work</h3>
-            <p data-en="Reads email, researches the web, drafts content, connects tools, and runs on a schedule." data-vi="Đọc email, nghiên cứu web, soạn nội dung, kết nối công cụ và chạy theo lịch.">Reads email, researches the web, drafts content, connects tools, and runs on a schedule.</p>
-          </div>
-          <div class="card">
-            <h3 data-en="Asks before acting" data-vi="Hỏi trước khi hành động">Asks before acting</h3>
-            <p data-en="You control permissions. It won't send messages or change external systems without approval." data-vi="Bạn kiểm soát quyền. Nó không gửi tin hay thay đổi hệ thống ngoài nếu chưa được duyệt.">You control permissions. It won't send messages or change external systems without approval.</p>
-          </div>
+          <div class="card"><h3 data-en="Agent with its own computer" data-vi="Agent có máy tính riêng">Agent with its own computer</h3><p data-en="Desktop, browser, files, and terminal in the cloud. Keeps working after you close your laptop." data-vi="Desktop, browser, file và terminal trên cloud. Tiếp tục làm việc sau khi bạn tắt laptop.">Desktop, browser, files, and terminal in the cloud.</p></div>
+          <div class="card"><h3 data-en="Named role with a clear job" data-vi="Vai trò rõ ràng">Named role with a clear job</h3><p data-en="Each Bot keeps its own memory and routines." data-vi="Mỗi Bot có memory và routine riêng.">Each Bot keeps its own memory and routines.</p></div>
+          <div class="card"><h3 data-en="Does real work" data-vi="Làm việc thật">Does real work</h3><p data-en="Reads email, researches the web, drafts content, connects tools." data-vi="Đọc email, nghiên cứu web, soạn nội dung, kết nối công cụ.">Reads email, researches the web, drafts content.</p></div>
+          <div class="card"><h3 data-en="Asks before acting" data-vi="Hỏi trước khi hành động">Asks before acting</h3><p data-en="You control permissions. It won't change external systems without approval." data-vi="Bạn kiểm soát quyền. Không thay đổi hệ thống ngoài nếu chưa được duyệt.">You control permissions.</p></div>
         </div>
       </div>
     </section>
 
-    <section>
-      <div class="container">
+    <section class="slide">
+      <div class="slide-inner">
         <h2 data-en="How Grok Bot works" data-vi="Grok Bot hoạt động thế nào">How Grok Bot works</h2>
         <p class="lead" data-en="One shared cloud computer, many specialist Bots" data-vi="Một máy tính đám mây chung, nhiều Bot chuyên biệt">One shared cloud computer, many specialist Bots</p>
         <div class="arch-box">
-          <h3 data-en="SHARED CLOUD COMPUTER" data-vi="MÁY TÍNH ĐÁM MÂY CHUNG">SHARED CLOUD COMPUTER</h3>
-          <p data-en="Browser sessions, files & terminal, connected apps (Gmail, Calendar, Notion, Slack…), skills library" data-vi="Browser sessions, file & terminal, app đã kết nối (Gmail, Calendar, Notion, Slack…), thư viện skills">Browser sessions, files & terminal, connected apps (Gmail, Calendar, Notion, Slack…), skills library</p>
+          <h3>SHARED CLOUD COMPUTER</h3>
+          <p data-en="Browser sessions · Files & terminal · Connected apps · Skills library" data-vi="Browser sessions · File & terminal · App đã kết nối · Thư viện skills">Browser sessions · Files & terminal · Connected apps · Skills library</p>
         </div>
         <div class="bots-row">
-          <div class="bot-card"><strong>Bot A</strong><span>Research Scout</span><p>Own memory<br>Own routines<br>Own conversation</p></div>
-          <div class="bot-card"><strong>Bot B</strong><span>Content Scout</span><p>Own memory<br>Own routines<br>Own conversation</p></div>
-          <div class="bot-card"><strong>Bot C</strong><span>Inbox Drafts</span><p>Own memory<br>Own routines<br>Own conversation</p></div>
+          <div class="bot-card"><strong>Bot A</strong><span>Research Scout</span></div>
+          <div class="bot-card"><strong>Bot B</strong><span>Content Scout</span></div>
+          <div class="bot-card"><strong>Bot C</strong><span>Inbox Drafts</span></div>
         </div>
-        <p class="note" data-en="Permissions & review layer sits on top. Bots ask before changing external systems." data-vi="Lớp quyền và review nằm trên cùng. Bot hỏi trước khi thay đổi hệ thống bên ngoài.">Permissions & review layer sits on top. Bots ask before changing external systems.</p>
       </div>
     </section>
 
-    <section class="alt">
-      <div class="container">
+    <section class="slide">
+      <div class="slide-inner">
         <h2 data-en="Three fields that define a Bot" data-vi="Ba trường định nghĩa một Bot">Three fields that define a Bot</h2>
         <div class="fields">
           <div class="field"><span>1</span><div><h3>Name</h3><p data-en="Short and memorable" data-vi="Ngắn và dễ nhớ">Short and memorable</p><em>Research Scout</em></div></div>
-          <div class="field"><span>2</span><div><h3>Title</h3><p data-en="One-line description of the main job" data-vi="Mô tả một dòng về công việc chính">One-line description of the main job</p><em>Weekly product researcher</em></div></div>
-          <div class="field"><span>3</span><div><h3>Description</h3><p data-en="Write it like a brief for a new hire" data-vi="Viết như brief cho nhân viên mới">Write it like a brief for a new hire</p><em>Research one topic at a time. Use the web and documents I share. Summarize findings with source links. Ask before changing any external service.</em></div></div>
+          <div class="field"><span>2</span><div><h3>Title</h3><p data-en="One-line description" data-vi="Mô tả một dòng">One-line description</p><em>Weekly product researcher</em></div></div>
+          <div class="field"><span>3</span><div><h3>Description</h3><p data-en="Write it like a brief for a new hire" data-vi="Viết như brief cho nhân viên mới">Write it like a brief for a new hire</p></div></div>
         </div>
       </div>
     </section>
 
-    <section>
-      <div class="container">
+    <section class="slide">
+      <div class="slide-inner">
         <h2 data-en="Interesting bots to try" data-vi="Một số Bot thú vị">Interesting bots to try</h2>
         <div class="eggbot-highlight">
           <h3>dr eggbot <span data-en="(by Lauren Tan)" data-vi="(bởi Lauren Tan)">(by Lauren Tan)</span></h3>
-          <p data-en="Designs other Grok Bots for you. Asks a few questions, then creates a tight bot with one job, one voice, and clear anti-jobs." data-vi="Thiết kế Bot khác cho bạn. Hỏi vài câu rồi tạo Bot chặt: một việc, một giọng, rõ việc không làm.">Designs other Grok Bots for you. Asks a few questions, then creates a tight bot with one job, one voice, and clear anti-jobs.</p>
+          <p data-en="Designs other Grok Bots for you. One job, one voice, clear anti-jobs." data-vi="Thiết kế Bot khác cho bạn. Một việc, một giọng, rõ việc không làm.">Designs other Grok Bots for you.</p>
         </div>
         <div class="bots-grid">
-          <div class="mini-card"><h4>Deal Hunter</h4><p data-en="Watches sales you care about and only pings when the discount is real" data-vi="Theo dõi sale bạn quan tâm và chỉ báo khi giảm giá thật">Watches sales you care about and only pings when the discount is real</p></div>
-          <div class="mini-card"><h4>Live Bot Map</h4><p data-en="Live animated map of every bot you run, grouped by role" data-vi="Bản đồ sống động các Bot bạn đang chạy, nhóm theo vai trò">Live animated map of every bot you run, grouped by role</p></div>
-          <div class="mini-card"><h4>Ghost / Privacy Scrubber</h4><p data-en="Removes your address, phone, and email from people-search sites" data-vi="Xóa địa chỉ, số điện thoại, email khỏi các trang tìm người">Removes your address, phone, and email from people-search sites</p></div>
-          <div class="mini-card"><h4>Side Hustle CEO</h4><p data-en="Pitches small-business ideas, then helps build one for you" data-vi="Đề xuất ý tưởng kinh doanh nhỏ rồi giúp bạn xây">Pitches small-business ideas, then helps build one for you</p></div>
-          <div class="mini-card"><h4>Spam-Call Scrubber</h4><p data-en="Finds your number on data brokers and files the opt-outs" data-vi="Tìm số của bạn trên data broker và gửi yêu cầu xóa">Finds your number on data brokers and files the opt-outs</p></div>
-          <div class="mini-card"><h4>Animator</h4><p data-en="Turns one sentence into an animated video" data-vi="Biến một câu thành video hoạt hình">Turns one sentence into an animated video</p></div>
+          <div class="mini-card"><h4>Deal Hunter</h4><p data-en="Only pings when the discount is real" data-vi="Chỉ báo khi giảm giá thật">Only pings when the discount is real</p></div>
+          <div class="mini-card"><h4>Live Bot Map</h4><p data-en="Live map of every bot you run" data-vi="Bản đồ sống động các Bot">Live map of every bot you run</p></div>
+          <div class="mini-card"><h4>Ghost / Privacy Scrubber</h4><p data-en="Removes your data from people-search sites" data-vi="Xóa dữ liệu khỏi trang tìm người">Removes your data from people-search sites</p></div>
+          <div class="mini-card"><h4>Side Hustle CEO</h4><p data-en="Pitches ideas, then helps build one" data-vi="Đề xuất ý tưởng rồi giúp xây">Pitches ideas, then helps build one</p></div>
         </div>
       </div>
     </section>
 
-    <section class="alt">
-      <div class="container">
-        <h2 data-en="Grok Bot Directory" data-vi="Grok Bot Directory">Grok Bot Directory</h2>
-        <p class="lead"><a href="https://grok-bot.directory/" target="_blank">grok-bot.directory</a></p>
-        <div class="dir-points">
-          <div><h3 data-en="Community Bots" data-vi="Bot cộng đồng">Community Bots</h3><p data-en="Ready-made Bots from the community" data-vi="Bot có sẵn từ cộng đồng">Ready-made Bots from the community</p></div>
-          <div><h3 data-en="Categories" data-vi="Danh mục">Categories</h3><p data-en="Sales, Marketing, Engineering, Product, Design, Personal…" data-vi="Sales, Marketing, Engineering, Product, Design, Personal…">Sales, Marketing, Engineering, Product, Design, Personal…</p></div>
-          <div><h3 data-en="Install & customize" data-vi="Cài và tùy chỉnh">Install & customize</h3><p data-en="Add a template, then rewrite the description" data-vi="Thêm template rồi viết lại description">Add a template, then rewrite the description</p></div>
-          <div><h3 data-en="Submit yours" data-vi="Đăng Bot của bạn">Submit yours</h3><p data-en="Share a Bot you built with others" data-vi="Chia sẻ Bot bạn xây với mọi người">Share a Bot you built with others</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
+    <section class="slide">
+      <div class="slide-inner">
         <h2 data-en="How Lauren Tan uses Grok Bot" data-vi="Lauren Tan dùng Grok Bot thế nào">How Lauren Tan uses Grok Bot</h2>
         <div class="lauren-header">
           <img src="assets/lauren_avatar.jpg" alt="Lauren Tan" class="avatar">
           <div>
             <h3>Lauren Tan</h3>
-            <p data-en="Principal Engineer at SpaceXAI · @poteto" data-vi="Principal Engineer tại SpaceXAI · @poteto">Principal Engineer at SpaceXAI · @poteto</p>
+            <p>@poteto · SpaceXAI</p>
           </div>
         </div>
         <div class="lauren-points">
-          <div class="card"><h4 data-en="Outer loop → Cursor" data-vi="Outer loop → Cursor">Outer loop → Cursor</h4><p data-en="Grok Bot gathers context from Slack, then hands clean prompts to cloud agents" data-vi="Grok Bot lấy context từ Slack rồi đưa prompt sạch cho cloud agents">Grok Bot gathers context from Slack, then hands clean prompts to cloud agents</p></div>
-          <div class="card"><h4 data-en="Agents merge their own PRs" data-vi="Agents tự merge PR">Agents merge their own PRs</h4><p data-en="She wakes up to 20+ already-landed PRs." data-vi="Sáng dậy đã có 20+ PR đã merge.">She wakes up to 20+ already-landed PRs.</p></div>
-          <div class="card"><h4 data-en="Trust curve" data-vi="Đường cong tin cậy">Trust curve</h4><p data-en="Start with 1–5 agents you watch closely. Scale only after verification works." data-vi="Bắt đầu với 1–5 agents. Chỉ scale khi verification chạy ổn.">Start with 1–5 agents you watch closely. Scale only after verification works.</p></div>
-          <div class="card"><h4 data-en="Eng lead bot" data-vi="Bot Eng lead">Eng lead bot</h4><p data-en="One bot only delegates. Others research, code, review, and ship." data-vi="Một bot chỉ delegate. Các bot khác research, code, review, ship.">One bot only delegates. Others research, code, review, and ship.</p></div>
+          <div class="card"><h4 data-en="Outer loop → Cursor" data-vi="Outer loop → Cursor">Outer loop → Cursor</h4><p data-en="Gathers context, hands clean prompts to agents" data-vi="Lấy context, đưa prompt sạch cho agents">Gathers context, hands clean prompts to agents</p></div>
+          <div class="card"><h4 data-en="Agents merge their own PRs" data-vi="Agents tự merge PR">Agents merge their own PRs</h4><p data-en="Wakes up to 20+ already-landed PRs" data-vi="Sáng dậy đã có 20+ PR đã merge">Wakes up to 20+ already-landed PRs</p></div>
+          <div class="card"><h4 data-en="Trust curve" data-vi="Đường cong tin cậy">Trust curve</h4><p data-en="Start with 1–5 agents. Scale after verification works." data-vi="Bắt đầu với 1–5 agents. Scale khi verification ổn.">Start with 1–5 agents.</p></div>
+          <div class="card"><h4 data-en="Eng lead bot" data-vi="Bot Eng lead">Eng lead bot</h4><p data-en="One bot only delegates. Others research, code, review, ship." data-vi="Một bot chỉ delegate. Các bot khác làm việc.">One bot only delegates.</p></div>
         </div>
       </div>
     </section>
 
-    <section class="cta">
-      <div class="container">
+    <section class="slide qr-slide">
+      <div class="slide-inner">
+        <h2 data-en="Download the slides" data-vi="Tải slide về">Download the slides</h2>
+        <p class="lead" data-en="Scan to get the PowerPoint" data-vi="Quét để tải file PowerPoint">Scan to get the PowerPoint</p>
+        <div class="qr-box">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=280x280&data=https://github.com/hungle90/grokbot-meetup" alt="QR Code" class="qr">
+          <p class="qr-url">github.com/hungle90/grokbot-meetup</p>
+        </div>
+        <p class="note" data-en="Or open the link on your phone" data-vi="Hoặc mở link trên điện thoại">Or open the link on your phone</p>
+      </div>
+    </section>
+
+    <section class="slide cta">
+      <div class="slide-inner">
         <h2 data-en="Now build your own Bot" data-vi="Giờ hãy xây Bot của bạn">Now build your own Bot</h2>
-        <p data-en="Everyone leaves with at least one Bot running. Ask anything during the demo." data-vi="Mọi người ra về với ít nhất một Bot đang chạy. Hỏi bất cứ lúc nào trong demo.">Everyone leaves with at least one Bot running. Ask anything during the demo.</p>
+        <p data-en="Everyone leaves with at least one Bot running." data-vi="Mọi người ra về với ít nhất một Bot đang chạy.">Everyone leaves with at least one Bot running.</p>
         <p class="contact">Hung Le · @hunglt9</p>
       </div>
     </section>
   </main>
-
-  <footer>
-    <div class="container">
-      <p>Build Your Own Grok Bot · Grok Bot Hanoi Meetup</p>
-    </div>
-  </footer>
 
   <script src="js/main.js"></script>
 </body>
